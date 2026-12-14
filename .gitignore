@@ -1,0 +1,27 @@
+# Local credentials, environment configuration and private material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.ppk
+*.p12
+*.pfx
+*.kubeconfig
+id_rsa*
+id_ed25519*
+credentials*
+secrets/
+private/
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+# Generated local configs and logs
+nginx/multicloud.conf
+*.log
+*.bak
+*.zip
+*.tar
+*.tar.gz
+.DS_Store
